@@ -1,0 +1,130 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6fa;
+            color: #243447;
+        }
+
+        header {
+            padding: 25px 20px;
+            background: #075b9a;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header a {
+            color: white;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        h2, h3 {
+            color: #075b9a;
+        }
+
+        .producto, .resumen, .vacio {
+            margin-bottom: 20px;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .error {
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            background: #ffe8e8;
+            color: #9b2020;
+        }
+
+        .controles {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        input[type="number"] {
+            width: 90px;
+            padding: 10px;
+            border: 1px solid #b9c8d6;
+            border-radius: 6px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        button, .boton {
+            display: inline-block;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 7px;
+            background: #075b9a;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .cambio {
+            min-width: 42px;
+            background: #e8f2fc;
+            color: #075b9a;
+            font-size: 20px;
+        }
+
+        .quitar {
+            background: #b83232;
+        }
+
+        .form-quitar {
+            margin-top: 15px;
+        }
+
+        .nota {
+            color: #526273;
+            line-height: 1.5;
+            font-size: 14px;
+        }
+
+        .total {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .acciones {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .continuar {
+            background: #187443;
+        }
+
+        .secundario {
+            background: #e8f2fc;
+            color: #075b9a;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            color: #526273;
+        }

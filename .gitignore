@@ -1,0 +1,7 @@
+/target/
+*.log
+.env
+.env.*
+/luchito_el_picante_FINAL.sql
+/nbproject/private/
+

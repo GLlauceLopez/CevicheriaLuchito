@@ -1,0 +1,103 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6fa;
+            color: #243447;
+        }
+
+        header {
+            padding: 25px 20px;
+            background: #075b9a;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header a {
+            color: white;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        h2, h3 {
+            color: #075b9a;
+        }
+
+        .personal, .pedido, .vacio {
+            margin-bottom: 20px;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .cabecera-pedido {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .cabecera-pedido h3 {
+            margin: 0;
+        }
+
+        .estado {
+            padding: 9px 15px;
+            background: #e8f2fc;
+            color: #075b9a;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .datos {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0 25px;
+            margin-top: 15px;
+        }
+
+        .datos p {
+            overflow-wrap: anywhere;
+            line-height: 1.5;
+        }
+
+        .total {
+            font-size: 20px;
+            font-weight: bold;
+            color: #075b9a;
+        }
+
+        .boton {
+            display: inline-block;
+            padding: 12px 18px;
+            background: #075b9a;
+            color: white;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            color: #526273;
+        }
+
+        @media (max-width: 600px) {
+            .datos {
+                grid-template-columns: 1fr;
+            }
+        }

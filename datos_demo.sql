@@ -1,0 +1,4 @@
+USE luchito_el_picante;
+INSERT INTO usuario(nombre,correo,clave_hash,rol,activo) SELECT 'Administrador demo','admin@luchito.local','pbkdf2_sha256$600000$FBlTDX3NF7zzb+Cwt8eIrA==$LQKIsm5wg6uTPMRZHzZJ7zc1joO9bq20g8BZbR9kOf4=','Administrador',TRUE WHERE NOT EXISTS (SELECT 1 FROM usuario WHERE correo='admin@luchito.local');
+INSERT INTO producto(id_usuario_creador,nombre,descripcion,precio,stock) SELECT id_usuario,'Bandeja pequeña','Pescado blanco, cebolla, ají, camote, cancha y chifle. Hasta 3 personas.',30,20 FROM usuario WHERE correo='admin@luchito.local' AND NOT EXISTS (SELECT 1 FROM producto WHERE nombre='Bandeja pequeña');
+INSERT INTO producto(id_usuario_creador,nombre,descripcion,precio,stock) SELECT id_usuario,'Bandeja grande','Pescado blanco, cebolla, ají, camote, cancha y chifle. Hasta 6 personas.',50,20 FROM usuario WHERE correo='admin@luchito.local' AND NOT EXISTS (SELECT 1 FROM producto WHERE nombre='Bandeja grande');
